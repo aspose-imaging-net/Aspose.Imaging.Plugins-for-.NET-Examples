@@ -1,0 +1,30 @@
+{
+  "scenario_id": "imaging-image-converter",
+  "package_id": "Aspose.Imaging",
+  "package_version": "24.12.0",
+  "target_framework": "net8.0",
+  "namespace_source": "NON_LOWCODE_PLUGIN",
+  "public_repo_kind": "PLUGIN_EXAMPLES",
+  "folder_namespace_segment": "",
+  "discovery_method": "PLUGIN_PAGE_PROBE",
+  "canonical_url": "https://products.aspose.net/imaging/image-converter/",
+  "claimed_symbols": [
+    "Directory.CreateDirectory",
+    "bmp.Save"
+  ],
+  "status": "generated",
+  "input_strategy": "programmatic",
+  "input_files": [],
+  "input_format": "",
+  "output_format": ".png",
+  "operation_kind": "convert",
+  "expected_output_extension": ".png",
+  "contract_input_format": "",
+  "contract_output_format": ".png",
+  "contract_operation_kind": "convert",
+  "contract_output_kind": "file",
+  "contract_output_cardinality": "single",
+  "contract_id": "imaging/image-converter",
+  "proven_wave": "W8",
+  "pclc_eligible": true
+}

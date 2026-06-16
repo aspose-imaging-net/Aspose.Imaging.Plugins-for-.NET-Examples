@@ -1,0 +1,15 @@
+{
+  "package": "imaging/image-cropper",
+  "sprint": "nonlowcode-publication-W9",
+  "date": "2026-06-16",
+  "nuget_package": "Aspose.Imaging 24.12.0",
+  "canonical_url": "https://products.aspose.net/imaging/image-cropper/",
+  "api_used": "Image.Create, Directory.CreateDirectory, Image.Create",
+  "restore": "PASS",
+  "build": "PASS",
+  "run": "UNTESTED",
+  "output_files": [],
+  "output_validation_status": "BUILD_VERIFIED",
+  "proven_wave": "W9",
+  "pclc_eligible": true
+}

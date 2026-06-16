@@ -1,0 +1,15 @@
+{
+  "package": "imaging/image-converter",
+  "sprint": "nonlowcode-publication-W8",
+  "date": "2026-06-16",
+  "nuget_package": "Aspose.Imaging 24.12.0",
+  "canonical_url": "https://products.aspose.net/imaging/image-converter/",
+  "api_used": "Directory.CreateDirectory, bmp.Save",
+  "restore": "PASS",
+  "build": "PASS",
+  "run": "UNTESTED",
+  "output_files": [],
+  "output_validation_status": "BUILD_VERIFIED",
+  "proven_wave": "W8",
+  "pclc_eligible": true
+}
