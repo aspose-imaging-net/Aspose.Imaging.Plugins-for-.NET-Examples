@@ -1,0 +1,1 @@
+# Aspose.Imaging.Plugins-for-.NET-Examples
