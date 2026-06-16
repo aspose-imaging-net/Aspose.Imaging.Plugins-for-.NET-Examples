@@ -1,0 +1,43 @@
+name: Build and Validate Aspose.Imaging Plugin Examples
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        example:
+          - examples/imaging/image-converter
+          - examples/imaging/image-resizer
+          - examples/imaging/image-compressor
+          - examples/imaging/image-cropper
+          - examples/imaging/image-filters
+          - examples/imaging/image-merger
+          - examples/imaging/add-watermark
+          - examples/imaging/image-rotator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Restore
+        run: dotnet restore ${{ matrix.example }}
+      - name: Build
+        run: dotnet build ${{ matrix.example }} --no-restore
+      - name: Validate expected-output
+        run: |
+          if [ ! -f "${{ matrix.example }}/expected-output.json" ]; then
+            echo "FAIL: missing expected-output.json in ${{ matrix.example }}"
+            exit 1
+          fi
+      - name: Validate manifest
+        run: |
+          if [ ! -f "${{ matrix.example }}/example.manifest.json" ]; then
+            echo "FAIL: missing example.manifest.json in ${{ matrix.example }}"
+            exit 1
+          fi
