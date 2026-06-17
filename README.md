@@ -14,6 +14,8 @@ C# examples for Aspose.Imaging plugin API, published from the lowcode-example-ge
 | [image-merger](examples/imaging/image-merger/) | convert | [Aspose.Imaging](https://www.nuget.org/packages/Aspose.Imaging) | [https://products.aspose.net/imaging/image-merger/](https://products.aspose.net/imaging/image-merger/) |
 | [add-watermark](examples/imaging/add-watermark/) | convert | [Aspose.Imaging](https://www.nuget.org/packages/Aspose.Imaging) | [https://products.aspose.net/imaging/add-watermark/](https://products.aspose.net/imaging/add-watermark/) |
 | [image-rotator](examples/imaging/image-rotator/) | convert | [Aspose.Imaging](https://www.nuget.org/packages/Aspose.Imaging) | [https://products.aspose.net/imaging/image-rotator/](https://products.aspose.net/imaging/image-rotator/) |
+| [animation-maker](examples/imaging/animation-maker/) | convert | [Aspose.Imaging](https://www.nuget.org/packages/Aspose.Imaging) | [https://products.aspose.net/imaging/animation-maker/](https://products.aspose.net/imaging/animation-maker/) |
+| [image-deskew](examples/imaging/image-deskew/) | convert | [Aspose.Imaging](https://www.nuget.org/packages/Aspose.Imaging) | [https://products.aspose.net/imaging/image-deskew/](https://products.aspose.net/imaging/image-deskew/) |
 
 ## Requirements
 
