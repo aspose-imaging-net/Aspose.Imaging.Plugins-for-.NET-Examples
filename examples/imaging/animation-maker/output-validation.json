@@ -1,0 +1,15 @@
+{
+  "package": "imaging/animation-maker",
+  "sprint": "nonlowcode-publication-W21",
+  "date": "2026-06-16",
+  "nuget_package": "Aspose.Imaging 24.12.0",
+  "canonical_url": "https://products.aspose.net/imaging/animation-maker/",
+  "api_used": "Directory.CreateDirectory, Image.Create, frame.SavePixels",
+  "restore": "PASS",
+  "build": "PASS",
+  "run": "UNTESTED",
+  "output_files": [],
+  "output_validation_status": "BUILD_VERIFIED",
+  "proven_wave": "W21",
+  "pclc_eligible": true
+}
